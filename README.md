@@ -11,8 +11,8 @@ I hold bachelor's degrees in **Information Technology** and **Physics**. This in
 
 ## Research at a glance
 
-- **16 research publications and papers**, including peer-reviewed articles and research preprints.
-- **35 manuscripts reviewed for Springer Nature journals**, contributing to scholarly peer review and research quality assessment.
+- **18 research publications and papers**, including peer-reviewed articles and research preprints.
+- **50+ manuscripts reviewed for Springer Nature journals**, contributing to scholarly peer review and research quality assessment.
 - Published research in Springer Nature journals, including *Discover Data*, *Discover Education*, *AI and Ethics*, *Discover Internet of Things*, *Discover Psychology*, and the *International Journal of Educational Technology in Higher Education*.
 
 ## Research interests
