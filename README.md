@@ -1,5 +1,5 @@
 # Aminu Muhammad Auwal
-### Cybersecurity Researcher | Cybercrime | AI Security | Digital Victimization
+### Cybersecurity | Cybercrime | AI Security | Digital Victimization
 
 I am a researcher working across cybersecurity, cybercrime, and the security and ethical implications of emerging technologies. My research examines both the technical and human dimensions of digital threats, with particular attention to cybercrime, digital victimization, web application security, and the challenges faced by resource-constrained environments. Interdisciplinary background (from IT and Physics) informs my work across analytical research, and applied security.
 
