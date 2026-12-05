@@ -1,9 +1,7 @@
 # Aminu Muhammad Auwal
 ### Cybersecurity Researcher | Cybercrime | AI Security | Digital Victimization
 
-I am a researcher from Nigeria working across cybersecurity, cybercrime, and the security and ethical implications of emerging technologies. My research examines both the technical and human dimensions of digital threats, with particular attention to cybercrime, digital victimization, web application security, and the challenges faced by resource-constrained environments.
-
-I hold bachelor's degrees in **Information Technology** and **Physics**. This interdisciplinary background informs my work across computational methods, analytical research, and applied cybersecurity.
+I am a researcher working across cybersecurity, cybercrime, and the security and ethical implications of emerging technologies. My research examines both the technical and human dimensions of digital threats, with particular attention to cybercrime, digital victimization, web application security, and the challenges faced by resource-constrained environments. Interdisciplinary background (from IT and Physics) informs my work across analytical research, and applied security.
 
 **Research profile:** [elvmeen.github.io](https://elvmeen.github.io/) · [ORCID](https://orcid.org/0009-0005-1799-7876) · [ResearchGate](https://www.researchgate.net/profile/Aminu-Muhammad-Auwal)
 
