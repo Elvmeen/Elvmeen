@@ -40,12 +40,9 @@ For the complete publication list, abstracts, and research details, visit my [Re
 
 ## Technical interests and tools
 
-Python · JavaScript · C++ / MQL5 · Linux · Web Application Security · Threat Modelling · Data Analysis · Security Testing · Automation
+Python · PHP · JavaScript · C++ / MQL5 · Linux · Web Application Security · Threat Modelling · Data Analysis · Security Testing · Automation
 
 ## Connect
 
-- Website: [elvmeen.github.io](https://elvmeen.github.io/)
-- ORCID: [0009-0005-1799-7876](https://orcid.org/0009-0005-1799-7876)
-- ResearchGate: [Aminu Muhammad Auwal](https://www.researchgate.net/profile/Aminu-Muhammad-Auwal)
 - GitHub: [@Elvmeen](https://github.com/Elvmeen)
 - X: [@elvmeen](https://twitter.com/elvmeen)
